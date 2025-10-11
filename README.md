@@ -142,5 +142,4 @@ This project is licensed under the MIT License. See the LICENSE file for details
 ## 📬 Let’s Connect
 
 - 📧 Email: [ayushgupta.codex.com](mailto:ayushgupta.codex.com)  
-- 🐛 GitHub Issues: [TaskNest Issues](https://github.com/CodeXayush79/TaskNest/issues)  
 - 🔗 Follow on LinkedIn: [@ayush-gupta004](https://www.linkedin.com/in/ayush-gupta004)
